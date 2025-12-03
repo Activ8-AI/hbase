@@ -20,7 +20,7 @@
     <!-- This is the hubspot shaded version of ZK. We added it here so that we don't pull in
     unexpected netty dependencies. This is problematic with the shade plugin because it flattens
     the dependency tree, so those dependencies become direct dependencies of the bundle. -->
-    <zookeeper.version>3.6.3-shaded-SNAPSHOT</zookeeper.version>
+    <zookeeper.version>3.8.4</zookeeper.version>
 
     <revision>2.6-hubspot-SNAPSHOT</revision>
   </properties>
